@@ -73,12 +73,12 @@ public class MyGLView extends GLContinuousTextureView {
         canvas.drawBitmap(bitmap, left, top, textureFilter);
 ```
 And there are many filters:
-* * PixelationFilter 
-* * HueFilter 
-* * SaturationFilter 
-* * TwoTextureFilter : The base filter that handles mix of two bitmap.
-* * LightenBlendFilter 
-* * FilterGroup  : Has a filter list that handles multiple filters.
+* PixelationFilter 
+* HueFilter 
+* SaturationFilter 
+* TwoTextureFilter : The base filter that handles mix of two bitmap.
+* LightenBlendFilter 
+* FilterGroup  : Has a filter list that handles multiple filters.
 
 See the example FilterActivity and CompareCanvasActivity for more details.
 
@@ -113,10 +113,10 @@ See the example FilterActivity and CompareCanvasActivity for more details.
             });
 
 ```
-So the view extends BaseGLTextureView can produce eglContext.
-The view extends GLSurfaceTextureProducerView can produce surfaceTexture.
-The view extends GLSharedContextView can use eglContext from other place.
-This is useful for camera, see the TextureCameraActivity for more details.
+* So the view extends BaseGLTextureView can produce eglContext.
+* The view extends GLSurfaceTextureProducerView can produce surfaceTexture.
+* The view extends GLSharedContextView can use eglContext from other place.
+* This is useful for camera, see the TextureCameraActivity for more details.
 
 
 
