@@ -119,4 +119,7 @@ See the example FilterActivity and CompareCanvasActivity for more details.
 * This is useful for camera, see the TextureCameraActivity for more details.
 
 
+# Flip and Rotation in Camera
+The preview from camera is default flipped. If you want to flip it, try setIsFlippedVertically from the RawTexture provided.
 
+For rotation, first you should know what your camera rotation is. Then if you want to rotate the preview, try ICanvasGL.BitmapMatrix. Or use ICanvasGL.rotate.(With canvas.save() and canvas.restore). See AnimActivity sample code.
